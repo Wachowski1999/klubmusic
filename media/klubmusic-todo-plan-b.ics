@@ -171,17 +171,17 @@ BEGIN:VEVENT
 UID:klubmusic-b-11@alejandrodiego.de
 DTSTAMP:20261223T080000Z
 DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
 SUMMARY:KLUBMUSIC · 4 Reels posten: Dame Más\, WC\, Bar\, Licht
-DESCRIPTION:Zwischen 1. und 6.1.\, jeweils 19:00\, AMANTE.\nPlan B · klu
+DESCRIPTION:Zwischen 1. und 7.1.\, jeweils 19:00\, AMANTE.\nPlan B · klu
  bmusic.alejandrodiego.de
 URL:https://klubmusic.alejandrodiego.de
 END:VEVENT
 BEGIN:VEVENT
 UID:klubmusic-b-12@alejandrodiego.de
 DTSTAMP:20261223T080000Z
-DTSTART:20270106T230000Z
-DTEND:20270106T231500Z
+DTSTART:20270107T230000Z
+DTEND:20270107T231500Z
 SUMMARY:KLUBMUSIC · KLUBMUSIC auf Spotify prüfen
 DESCRIPTION:Release Plan B. Ist die EP online?\nPlan B · klubmusic.aleja
  ndrodiego.de
@@ -195,8 +195,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:klubmusic-b-13@alejandrodiego.de
 DTSTAMP:20261223T080000Z
-DTSTART:20270107T090000Z
-DTEND:20270107T092000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T092000Z
 SUMMARY:KLUBMUSIC · Collab-Post + Story: KLUBMUSIC out now
 DESCRIPTION:Feed-Post als Collab: davidlohlein · amante · alejandr0____
  ___ · wedaves. Slides in „00 ZUM POSTEN“.\nPlan B · klubmusic.aleja
@@ -211,8 +211,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:klubmusic-b-14@alejandrodiego.de
 DTSTAMP:20261223T080000Z
-DTSTART:20270107T090000Z
-DTEND:20270107T092000Z
+DTSTART:20270108T090000Z
+DTEND:20270108T092000Z
 SUMMARY:KLUBMUSIC · Newsletter senden: „KLUBMUSIC out now.“
 DESCRIPTION:David sendet\, mit Spotify-Link.\nPlan B · klubmusic.alejand
  rodiego.de
