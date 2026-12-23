@@ -1,0 +1,226 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//AMANTE//KLUBMUSIC//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:KLUBMUSIC Plan B
+BEGIN:VEVENT
+UID:klubmusic-b-0@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261224T110000Z
+DTEND:20261224T113000Z
+SUMMARY:KLUBMUSIC · Entscheidung Plan A oder B
+DESCRIPTION:Alejandro + David: Liefert der Vertrieb zum 31.12.? Ja = Plan
+  A\, nein = Plan B.\nPlan B · klubmusic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Entscheidung Plan A oder B
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-1@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261226T110000Z
+DTEND:20261226T112000Z
+SUMMARY:KLUBMUSIC · AMANTE Story: flashy „31.12.“
+DESCRIPTION:David postet\, Alejandro liefert die Story.\nPlan B · klubmu
+ sic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMANTE Story: flashy „31.12.“
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-2@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261226T170000Z
+DTEND:20261226T172000Z
+SUMMARY:KLUBMUSIC · Newsletter senden: „something for your new year's 
+ eve“
+DESCRIPTION:David sendet. Text auf klubmusic.alejandrodiego.de\, Folie 18
+ .\nPlan B · klubmusic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Newsletter senden: „something for your new year's eve“
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-3@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261227T180000Z
+DTEND:20261227T182000Z
+SUMMARY:KLUBMUSIC · AMANTE Reel: Bassbox · Nympho
+DESCRIPTION:David postet\, Alejandro liefert das Reel.\nPlan B · klubmus
+ ic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMANTE Reel: Bassbox · Nympho
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-4@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261229T110000Z
+DTEND:20261229T112000Z
+SUMMARY:KLUBMUSIC · AMANTE Story: „2 days“
+DESCRIPTION:David postet.\nPlan B · klubmusic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMANTE Story: „2 days“
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-5@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T182000Z
+SUMMARY:KLUBMUSIC · AMANTE Reel: Set Lissabon · Wanna Have Fun
+DESCRIPTION:David postet\, Set-Material sichtet David.\nPlan B · klubmus
+ ic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMANTE Reel: Set Lissabon · Wanna Have Fun
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-6@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261230T110000Z
+DTEND:20261230T112000Z
+SUMMARY:KLUBMUSIC · AMANTE Story: „tomorrow“
+DESCRIPTION:David postet.\nPlan B · klubmusic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMANTE Story: „tomorrow“
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-7@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261230T140000Z
+DTEND:20261230T143000Z
+SUMMARY:KLUBMUSIC · Download-Seite prüfen
+DESCRIPTION:Finale Master in der richtigen Reihenfolge auf Download-Seite
+  und Hör-Link? Vor dem Geschenk.\nPlan B · klubmusic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Download-Seite prüfen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-8@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261230T180000Z
+DTEND:20261230T182000Z
+SUMMARY:KLUBMUSIC · AMANTE Reel: Mischpult · On La Desk
+DESCRIPTION:David postet.\nPlan B · klubmusic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMANTE Reel: Mischpult · On La Desk
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-9@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T172000Z
+SUMMARY:KLUBMUSIC · Newsletter senden: „KLUBMUSIC is yours.“
+DESCRIPTION:David sendet. Geschenk an die amantes\, mit Download-Link.\nP
+ lan B · klubmusic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Newsletter senden: „KLUBMUSIC is yours.“
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-10@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T172000Z
+SUMMARY:KLUBMUSIC · AMANTE Story: „for the amantes“
+DESCRIPTION:David postet. Kein Feed-Post.\nPlan B · klubmusic.alejandrod
+ iego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:AMANTE Story: „for the amantes“
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-11@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270107
+SUMMARY:KLUBMUSIC · 4 Reels posten: Dame Más\, WC\, Bar\, Licht
+DESCRIPTION:Zwischen 1. und 6.1.\, jeweils 19:00\, AMANTE.\nPlan B · klu
+ bmusic.alejandrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-12@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270106T230000Z
+DTEND:20270106T231500Z
+SUMMARY:KLUBMUSIC · KLUBMUSIC auf Spotify prüfen
+DESCRIPTION:Release Plan B. Ist die EP online?\nPlan B · klubmusic.aleja
+ ndrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:KLUBMUSIC auf Spotify prüfen
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-13@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T092000Z
+SUMMARY:KLUBMUSIC · Collab-Post + Story: KLUBMUSIC out now
+DESCRIPTION:Feed-Post als Collab: davidlohlein · amante · alejandr0____
+ ___ · wedaves. Slides in „00 ZUM POSTEN“.\nPlan B · klubmusic.aleja
+ ndrodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Collab-Post + Story: KLUBMUSIC out now
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:klubmusic-b-14@alejandrodiego.de
+DTSTAMP:20261223T080000Z
+DTSTART:20270107T090000Z
+DTEND:20270107T092000Z
+SUMMARY:KLUBMUSIC · Newsletter senden: „KLUBMUSIC out now.“
+DESCRIPTION:David sendet\, mit Spotify-Link.\nPlan B · klubmusic.alejand
+ rodiego.de
+URL:https://klubmusic.alejandrodiego.de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Newsletter senden: „KLUBMUSIC out now.“
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
